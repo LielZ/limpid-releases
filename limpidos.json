@@ -1,29 +1,27 @@
 {
- "version": "1.0-717",
- "date": "2026-11-20",
+ "version": "1.0-754",
+ "date": "2026-12-01",
  "notes": [
-  "After a restart, your DAC is ready right away, even when it comes up a few seconds after the computer. No need to choose it again.",
-  "When your DAC comes back after being off or unplugged, Limpid OS takes it again by itself.",
-  "A DAC that came up at a slow USB speed, though it can go faster, is reconnected by Limpid OS once, by itself, as unplugging it and plugging it back in would."
+  "When this computer has no license, Buy a license in Settings, License opens the plans on your account page. Once you have bought one, Limpid turns on by itself."
  ],
  "files": [
   {
-   "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-717/bzImage",
+   "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-754/bzImage",
    "size": 12104704,
    "sha256": "6514e9c498e7dfa368f9b0a71414b30f097d4cd61b72890b08d0b4bf17e5d1b7",
    "name": "bzImage"
   },
   {
-   "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-717/initramfs",
-   "size": 41191308,
-   "sha256": "2c494eca0272231163981167d1d0a4407750344bc03b09cada757ce5be301841",
+   "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-754/initramfs",
+   "size": 41191972,
+   "sha256": "e637fffc8db511dc5f0607ec6dfbdd93f35cff67e585e9c5f172174839392065",
    "name": "initramfs"
   }
  ],
- "stick": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-717/limpid-os-1.0-717.zip",
+ "stick": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-754/limpid-os-1.0-754.zip",
  "image": {
-  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-717/limpid-os-1.0-717.zip",
-  "size": 55910721,
-  "sha256": "ee0996f509dda6259dc1e1f4fb16319348d48d81f6f44b58e93d0fb83c9562da"
+  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-754/limpid-os-1.0-754.zip",
+  "size": 55908475,
+  "sha256": "ac7a97b24e7412daa115b27c6b516ba903e2a6d5778d68a2cb2a0b1cf0130106"
  }
 }
