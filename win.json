@@ -1,19 +1,19 @@
 {
- "version": "1.0-734",
- "date": "2026-11-23",
+ "version": "1.0-754",
+ "date": "2026-12-01",
  "notes": [
-  "Plugins work on Windows 10, version 2004 and later, and Limpid no longer says it was not tested there. Before, every plugin stopped on Windows 10 right after it started.",
-  "Installing Limpid puts its shortcut on the desktop too.",
-  "Before Limpid installs Lyrion for streaming, you tick a box to agree to Lyrion's Terms of Service and Privacy Policy, with links to both."
+  "When this PC has no license, Buy a License opens the plans on your account page. Once you have bought one, Limpid turns on here by itself.",
+  "When your license is in use on another computer, Buy Another License gets this PC a license of its own.",
+  "A plugin's page opened while the plugin is still starting no longer stops it."
  ],
  "x64": {
-  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-734/Limpid-1.0-734-x64.exe",
-  "size": 79097554,
-  "sha256": "ea449ea0f7282149aabe2c3395b2fa9374fbaa05df31874ef22f3528d3353507"
+  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-754/Limpid-1.0-754-x64.exe",
+  "size": 79098359,
+  "sha256": "3099ac434671d79a5be0da46e2d18219b5ce070a883af607a1feb4633bf53aac"
  },
  "arm64": {
-  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-734/Limpid-1.0-734-arm64.exe",
-  "size": 75875705,
-  "sha256": "919e453dff4eec3773938c38d5d43d5cbba4cead67632d1fe406759938814da1"
+  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-754/Limpid-1.0-754-arm64.exe",
+  "size": 75876550,
+  "sha256": "6e83b05cb91bdc7e98d32f8e1cd5dcd0cad753b85f9b3964405df2d3fe24d2fa"
  }
 }
