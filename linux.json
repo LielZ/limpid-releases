@@ -1,17 +1,20 @@
 {
- "version": "1.0-716",
- "date": "2026-11-20",
+ "version": "1.0-754",
+ "date": "2026-12-01",
  "notes": [
-  "Songs and albums you kept from a streaming service you are not signed in to are greyed, with \"Connect to <service> to play\"."
+  "When this computer has no license, Buy a License opens the plans on your account page. Once you have bought one, Limpid turns on here by itself.",
+  "When your license is in use on another computer, Buy Another License gets this computer a license of its own.",
+  "A plugin's page opened while the plugin is still starting no longer stops it.",
+  "Before Limpid installs Lyrion for streaming, you tick a box to agree to Lyrion's Terms of Service and Privacy Policy, with links to both."
  ],
  "x64": {
-  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-716/Limpid-1.0-716-x64.tar.gz",
-  "size": 47237314,
-  "sha256": "f60439d5e298f0376ca1d79e305372389e34fc1bd594ce099ed0ec33ca465854"
+  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-754/Limpid-1.0-754-x64.tar.gz",
+  "size": 47243819,
+  "sha256": "2ee93e67c6e0e024f9ab39826ae41d3321a7ff2d4d5268f26704b9ebc2f8bcb7"
  },
  "arm64": {
-  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-716/Limpid-1.0-716-arm64.tar.gz",
-  "size": 45107749,
-  "sha256": "53e56367c11e8e2805a1630ac9c9665f631f626e6aa8c14a4aae6fd0473db38b"
+  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-754/Limpid-1.0-754-arm64.tar.gz",
+  "size": 45113306,
+  "sha256": "e47d839abaab28964685ba8d648db6ebf32234cce1a019a807a5b15b8eade316"
  }
 }
