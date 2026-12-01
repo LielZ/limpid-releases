@@ -1,19 +1,18 @@
 {
- "version": "1.0-754",
+ "version": "1.0-762",
  "date": "2026-12-01",
  "notes": [
-  "When this PC has no license, Buy a License opens the plans on your account page. Once you have bought one, Limpid turns on here by itself.",
-  "When your license is in use on another computer, Buy Another License gets this PC a license of its own.",
-  "A plugin's page opened while the plugin is still starting no longer stops it."
+  "Streaming through Lyrion now works on a PC whose antivirus checks secure connections, such as ESET's SSL/TLS filtering. Limpid sets Lyrion up for it by itself: nothing to change in the antivirus.",
+  "Support, in News & Support, says that replies may be written with AI assistance."
  ],
  "x64": {
-  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-754/Limpid-1.0-754-x64.exe",
-  "size": 79098359,
-  "sha256": "3099ac434671d79a5be0da46e2d18219b5ce070a883af607a1feb4633bf53aac"
+  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-762/Limpid-1.0-762-x64.exe",
+  "size": 79101002,
+  "sha256": "ee2429c4bc8146a59196cd1760d3d2afee5957fb7a68e47dbb7a27f88c9778a8"
  },
  "arm64": {
-  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-754/Limpid-1.0-754-arm64.exe",
-  "size": 75876550,
-  "sha256": "6e83b05cb91bdc7e98d32f8e1cd5dcd0cad753b85f9b3964405df2d3fe24d2fa"
+  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-762/Limpid-1.0-762-arm64.exe",
+  "size": 75879184,
+  "sha256": "18d9e4498daa32af609614b69c17ce4cf7422b11ea689e895fd536f0ac70645b"
  }
 }
