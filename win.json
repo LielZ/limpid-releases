@@ -1,18 +1,17 @@
 {
- "version": "1.0-762",
+ "version": "1.0-764",
  "date": "2026-12-01",
  "notes": [
-  "Streaming through Lyrion now works on a PC whose antivirus checks secure connections, such as ESET's SSL/TLS filtering. Limpid sets Lyrion up for it by itself: nothing to change in the antivirus.",
-  "Support, in News & Support, says that replies may be written with AI assistance."
+  "Send Diagnostic also sends what Limpid noted about Lyrion, so a streaming problem can be found faster."
  ],
  "x64": {
-  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-762/Limpid-1.0-762-x64.exe",
-  "size": 79101002,
-  "sha256": "ee2429c4bc8146a59196cd1760d3d2afee5957fb7a68e47dbb7a27f88c9778a8"
+  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-764/Limpid-1.0-764-x64.exe",
+  "size": 79101013,
+  "sha256": "8f5ac0ce6881da41cde89996cd940ae496654617a6627bb0398d609112aa1d6e"
  },
  "arm64": {
-  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-762/Limpid-1.0-762-arm64.exe",
-  "size": 75879184,
-  "sha256": "18d9e4498daa32af609614b69c17ce4cf7422b11ea689e895fd536f0ac70645b"
+  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-764/Limpid-1.0-764-arm64.exe",
+  "size": 75879164,
+  "sha256": "7c0e9380a4935343e8792e8d962d4a0d03e47007f0450d0f02eb2db39431f7ac"
  }
 }
