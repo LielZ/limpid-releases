@@ -1,13 +1,12 @@
 {
- "version": "1.0-762",
+ "version": "1.0-764",
  "date": "2026-12-01",
  "notes": [
-  "Streaming through Lyrion now works on a Mac whose antivirus checks secure connections, such as ESET's SSL/TLS filtering. Limpid sets Lyrion up for it by itself: nothing to change in the antivirus.",
-  "Support, in News & Support, says that replies may be written with AI assistance."
+  "Send Diagnostic also sends what Limpid noted about Lyrion, so a streaming problem can be found faster."
  ],
  "dmg": {
-  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-762/Limpid-1.0-762.dmg",
-  "size": 21633672,
-  "sha256": "05a452923cf275e02cdb27170171a1394b7ba46df7f7d2cfc6a72e9f90548108"
+  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-764/Limpid-1.0-764.dmg",
+  "size": 21633632,
+  "sha256": "71c965b680083a3124158c5cd31fa4954bf39ea5f903f9298b3812555ba0ed17"
  }
 }
