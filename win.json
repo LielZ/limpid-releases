@@ -1,17 +1,21 @@
 {
- "version": "1.0-764",
- "date": "2026-12-01",
+ "version": "1.0-769",
+ "date": "2026-12-15",
  "notes": [
-  "Send Diagnostic also sends what Limpid noted about Lyrion, so a streaming problem can be found faster."
+  "At the bottom of the side list, Limpid shows what it is reading or preparing and how far it is, in percent: your music, its covers, DSD & DXD, the Visualizer.",
+  "Add as many music folders as you like. With more than 32, reading never ended and no music showed.",
+  "When a disk with many music folders is disconnected and connected again, all of its music comes back.",
+  "One damaged song no longer keeps the rest from being read.",
+  "Send Diagnostic also sends your music folders and how their reading is going, so a problem with a disk can be found."
  ],
  "x64": {
-  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-764/Limpid-1.0-764-x64.exe",
-  "size": 79101013,
-  "sha256": "8f5ac0ce6881da41cde89996cd940ae496654617a6627bb0398d609112aa1d6e"
+  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-769/Limpid-1.0-769-x64-update.exe",
+  "size": 79114090,
+  "sha256": "619a86588ec39ac9c10371e422c6c11cd9c5e4cfcc2fff01df6a21b382c7742b"
  },
  "arm64": {
-  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-764/Limpid-1.0-764-arm64.exe",
-  "size": 75879164,
-  "sha256": "7c0e9380a4935343e8792e8d962d4a0d03e47007f0450d0f02eb2db39431f7ac"
+  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-769/Limpid-1.0-769-arm64-update.exe",
+  "size": 75892292,
+  "sha256": "f4be1ef38c054ca8eac95d243e7a14e1295a8f99768c6d286768bc5f9c8812ec"
  }
 }
