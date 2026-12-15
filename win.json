@@ -1,21 +1,18 @@
 {
- "version": "1.0-769",
+ "version": "1.0-774",
  "date": "2026-12-15",
  "notes": [
-  "At the bottom of the side list, Limpid shows what it is reading or preparing and how far it is, in percent: your music, its covers, DSD & DXD, the Visualizer.",
-  "Add as many music folders as you like. With more than 32, reading never ended and no music showed.",
-  "When a disk with many music folders is disconnected and connected again, all of its music comes back.",
-  "One damaged song no longer keeps the rest from being read.",
-  "Send Diagnostic also sends your music folders and how their reading is going, so a problem with a disk can be found."
+  "Setting up streaming installs Lyrion Music Server also when the name of your Windows user folder has a space or special letters in it.",
+  "When Lyrion Music Server could not be installed whole, Limpid says so, and Save Report to Desktop holds the reason."
  ],
  "x64": {
-  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-769/Limpid-1.0-769-x64-update.exe",
-  "size": 79114090,
-  "sha256": "619a86588ec39ac9c10371e422c6c11cd9c5e4cfcc2fff01df6a21b382c7742b"
+  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-774/Limpid-1.0-774-x64-update.exe",
+  "size": 79114938,
+  "sha256": "d109eaf9fc93e0a6909f0ee917b3b5c1ae1436c666117148952b76e96baa202a"
  },
  "arm64": {
-  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-769/Limpid-1.0-769-arm64-update.exe",
-  "size": 75892292,
-  "sha256": "f4be1ef38c054ca8eac95d243e7a14e1295a8f99768c6d286768bc5f9c8812ec"
+  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-774/Limpid-1.0-774-arm64-update.exe",
+  "size": 75893020,
+  "sha256": "bd6b9bd145dddb78841f839443c6452dde88c645f2c850b0b1bdd7749028aae2"
  }
 }
