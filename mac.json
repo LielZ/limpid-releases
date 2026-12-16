@@ -1,16 +1,16 @@
 {
- "version": "1.0-768",
- "date": "2026-12-15",
+ "version": "1.0-775",
+ "date": "2026-12-16",
  "notes": [
-  "At the bottom of the side list, Limpid shows what it is reading or preparing and how far it is, in percent: your music, its covers, DSD & DXD, the Visualizer.",
-  "Add as many music folders as you like. With more than 32, reading never ended and no music showed.",
-  "Songs added to many music folders at once all show up.",
-  "If Limpid can't read your music, it says why. One damaged song no longer keeps the rest from being read.",
-  "Send Diagnostic also sends your music folders and how their reading is going, so a problem with a disk can be found."
+  "Your songs show as soon as they are found, while Limpid goes on searching the rest of the folder.",
+  "Folders with many other files in them are searched much faster.",
+  "Missing covers are found again: Limpid no longer gives up when the cover service is busy.",
+  "A small ring next to Add Folder shows how far Limpid is with your music and its covers. Point at it to read what it is doing. It takes the place of the lines at the bottom of the side list, and stays until the work is done.",
+  "Send Diagnostic no longer asks how it sounded: just send. It also sends more details, so a problem is found faster."
  ],
  "dmg": {
-  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-768/Limpid-1.0-768.dmg",
-  "size": 21805071,
-  "sha256": "4532a74a3624ded76c823cc593d408e8caa027cd382be829fd6ec639b5fe01e3"
+  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-775/Limpid-1.0-775.dmg",
+  "size": 21825905,
+  "sha256": "037459919ad613c5955003e7cebcaeeb4384b8443073d932e7c259dce8ba3173"
  }
 }
