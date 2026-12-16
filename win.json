@@ -1,18 +1,20 @@
 {
- "version": "1.0-774",
- "date": "2026-12-15",
+ "version": "1.0-775",
+ "date": "2026-12-16",
  "notes": [
-  "Setting up streaming installs Lyrion Music Server also when the name of your Windows user folder has a space or special letters in it.",
-  "When Lyrion Music Server could not be installed whole, Limpid says so, and Save Report to Desktop holds the reason."
+  "Your songs show as soon as they are found, while Limpid goes on searching the rest of the folder.",
+  "Missing covers are found again: Limpid no longer gives up when the cover service is busy.",
+  "A small ring next to Add Folder shows how far Limpid is with your music and its covers. Point at it to read what it is doing. It takes the place of the lines at the bottom of the side list, and stays until the work is done.",
+  "Send Diagnostic no longer asks how it sounded: just send. It also sends more details, so a problem is found faster."
  ],
  "x64": {
-  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-774/Limpid-1.0-774-x64-update.exe",
-  "size": 79114938,
-  "sha256": "d109eaf9fc93e0a6909f0ee917b3b5c1ae1436c666117148952b76e96baa202a"
+  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-775/Limpid-1.0-775-x64-update.exe",
+  "size": 79118245,
+  "sha256": "9da43000d160967985b5ed96029a8e6464c32be231fb5f6e849decaa1319b2e7"
  },
  "arm64": {
-  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-774/Limpid-1.0-774-arm64-update.exe",
-  "size": 75893020,
-  "sha256": "bd6b9bd145dddb78841f839443c6452dde88c645f2c850b0b1bdd7749028aae2"
+  "url": "https://github.com/LielZ/limpid-releases/releases/download/v1.0-775/Limpid-1.0-775-arm64-update.exe",
+  "size": 75896382,
+  "sha256": "79b9b2c14e822e9c0ea6f15494990de402a0ce18b4cc45abd64003fe929e9b93"
  }
 }
